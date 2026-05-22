@@ -1,0 +1,182 @@
+#price-conditions .condition-list{
+    margin: 12px 10px 0px 47px;
+
+}
+#price-conditions .add-rule{
+    margin: 12px 10px 0px 50px;
+
+}
+#price-conditions .add-group{
+    margin: 12px 10px 0px 0;
+}
+
+#price-conditions .add-rule,
+#price-conditions .add-group{
+    color: #113c7d;
+    text-decoration: none;
+    cursor: pointer;
+    border-bottom: 1px dashed #113c7d;
+    display: inline-block;
+    font-weight: bold;
+    font-size: 13px;
+    line-height: 16px;
+    position: relative;
+    top: 6px;
+}
+
+#price-conditions .add-role:hover,
+#price-conditions .add-group:hover{
+    border-bottom: none;
+}
+.noSelectText{
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+
+}
+
+.bth-checkbox:checked + label + label{
+    font-weight: bold;
+    background-color: rgb(223, 232, 188);
+    background-image: -webkit-linear-gradient(top, rgb(230, 236, 201), rgb(214, 225, 169));
+}
+
+div.condition-border {
+    padding: 10px 8px 5px 70px;
+    box-shadow: 0 1px 0 #eeeeee;
+    -webkit-box-shadow: 0 1px 0 #eeeeee;
+    border: 1px solid #caced7;
+    border-radius: 4px;
+    background-color: #fdfefe;
+    font-weight: bold;
+    font-size: 13px;
+    line-height: 16px;
+    position: relative;
+}
+
+.bth-checkbox {
+    position: relative;
+    z-index: 1;
+}
+
+.bth-checkbox + label + label {
+    border: 1px solid rgb(166, 155, 155);
+    border-radius: 2px;
+    padding: 5px 10px 5px 28px;
+    margin: 0px 0px 4px;
+    position: relative;
+    left: -27px;
+    display: inline-block;
+    background: #f3f6f7;
+    background-image: -webkit-linear-gradient(top, #f8f8f9, #f2f6f8);
+    background-image: -moz-linear-gradient(top, #f8f8f9, #f2f6f8);
+    background-image: -ms-linear-gradient(top, #f8f8f9, #f2f6f8);
+    background-image: -o-linear-gradient(top, #f8f8f9, #f2f6f8);
+    background-image: linear-gradient(top, #f8f8f9, #f2f6f8);
+}
+
+.condition-rules-list{
+    position: relative;
+    padding-left: 47px;
+
+}
+
+.condition-rules-list .condition-group{
+    z-index: 16;
+    padding: 10px 21px 21px 10px;
+    box-shadow: 0 1px 0 #eceded;
+    -webkit-box-shadow: 0 1px 0 #eceded;
+    border: 1px solid #c9cdd6;
+    border-radius: 4px;
+    background-color: #edf5f6;
+    margin-top: 10px;
+    position: relative;
+}
+
+.condition-rules-list .rule  {
+    padding: 5px 8px 5px 12px;
+    box-shadow: inset 0 1px 0 #eceded;
+    -webkit-box-shadow: inset 0 1px 0 #eceded;
+    border: 1px solid #d8d8d8;
+    border-radius: 4px;
+    background-color: #f7f9fa;
+    background-image: -webkit-linear-gradient(top, #fafbfc, #f8f9fa);
+    background-image: -moz-linear-gradient(top, #fafbfc, #f8f9fa);
+    background-image: -o-linear-gradient(top, #fafbfc, #f8f9fa);
+    background-image: linear-gradient(top, #fafbfc, #f8f9fa);
+    font-weight: bold;
+    margin-top: 10px;
+    position: relative;
+    z-index: 16;
+}
+
+.condition-rules-list .condition-rules-list .rule:first-child{
+    margin-top: 20px;
+}
+
+.condition-rules-list .rule-name {
+    display: inline-block;
+    padding: 4px 8px 4px 8px;
+    box-shadow: inset 0 1px 0 #f3f6e4;
+    -webkit-box-shadow: inset 0 1px 0 #f3f6e4;
+    border: 1px solid #b4bd98;
+    border-radius: 2px;
+    background-color: #dfe8bc;
+    background-image: -webkit-linear-gradient(top, #e6ecc9, #d6e1a9);
+    background-image: -moz-linear-gradient(top, #e6ecc9, #d6e1a9);
+    background-image: -o-linear-gradient(top, #e6ecc9, #d6e1a9);
+    background-image: linear-gradient(to top, #e6ecc9, #d6e1a9);
+    min-width: 87px;
+    text-align: center;
+}
+.condition-rules-list .rule-name,
+.condition-rules-list .compare-list{
+    margin-right: 10px;
+}
+
+
+.condition-rules-list .logic {
+    position: absolute;
+    margin-top: -10px;
+    left: -16px;
+    width: 45px;
+    height: 30px;
+    border-radius: 10px;
+    color: #ffffff;
+    font-weight: bold;
+    border: 0 none transparent;
+    line-height: 30px;
+    white-space: nowrap;
+    padding: 0 20px 0 10px;
+    cursor: pointer;
+    text-align: right;
+    background-color: #dddddd;
+    z-index: 15;
+}
+
+.condition-rules-list .logic.logic-0,
+.condition-rules-list .logic.logic-2 {
+    background-color: #9cbd6d;
+}
+
+.condition-rules-list .logic.logic-1,
+.condition-rules-list .logic.logic-3 {
+    background-color: #88abc2;
+}
+
+.condition-rules-list .delete {
+    position: absolute;
+    font-size: 23px;
+    width: 31px;
+    height: 27px;
+    color: #999999;
+    top: 0;
+    right: 0;
+    cursor: pointer;
+}
+.condition-rules-list .delete:hover{
+    color: #000000;
+}

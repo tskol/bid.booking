@@ -1,0 +1,415 @@
+/* Booking Template CSS*/
+.booking-wrapper {
+    /* border: solid 1px Silver; */
+    background: #ffffff;
+    overflow: hidden;
+}
+.booking-wrapper .s-time-box, .booking-wrapper .booking{
+	font-family: arial;
+}
+
+.booking-wrapper .g-clr {
+	clear:both;
+}
+.booking-wrapper .booking-wrap{
+    width: 814px;
+}
+.booking-wrapper ul#tabs{
+	list-style: none;
+	padding-left: 0px;
+}
+
+.booking-wrapper #tabs li.g-left {
+    display: block;
+    float: left;
+	width:30%;
+}
+.booking-wrapper #tabs li a{
+    background: #FFFFFF;
+    padding: 12px 21px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    display: block;
+    position: relative;
+	border-bottom: 1px solid #ccc;
+    border-top: 1px solid #ccc;
+    border-right: 1px solid #ccc;
+}
+
+.booking-wrapper #tabs li a.selected, .booking-wrapper #tabs li a.selected:hover{
+    top: 1px;
+    border-left: 1px solid silver;
+    background: #2CA300;
+    color: #ffffff;
+}
+
+.booking-wrapper #tabs li a:hover{
+    box-shadow: -1px -1px 1px #D8D4D4;
+}
+
+.booking-wrapper .tab-items-wrapper {
+    margin: 0 105px 0 10px;
+    padding: 20px 20px 30px;
+    border: solid 1px silver;
+    background: #ffffff;
+    overflow: hidden;
+}
+.booking-wrapper .g-left {
+	float: left;
+}
+.booking-wrapper .g-right {
+    float: right;
+}
+
+.booking-wrapper .description {
+	padding: 16px 15px 4px;line-height: 16px;
+}
+.booking-wrapper .description .g-left {
+	width:30%;
+}
+.booking-wrapper .description .g-right {
+    width: 60%;
+}
+.booking-wrapper .column-time {
+    width: 75px;
+}
+
+.booking-wrapper .column-time.g-right{
+}
+
+.booking-wrapper .column-time.g-left{
+}
+.booking-wrapper .column-time table{
+    width: 100%;
+}
+
+.booking-wrapper .booking{
+    margin: 0 2px 2px 2px;
+}
+.booking-wrapper .booking table thead {
+	height: 72px;
+}
+.booking-wrapper table td {
+	margin: 0px;
+	padding: 0px;
+}
+
+.booking-wrapper .s-time{
+    line-height: 24px;
+    border: 1px solid #c6c6c6;
+    text-align: center;
+    width: 100%;
+    overflow: hidden;
+    background: #BBFFB0;
+	height: 36px;
+	margin: 1px;
+}
+
+.booking-wrapper .s-time .g-left{
+    border-right: 1px solid #B9B9B9;
+    text-align: center;
+    width: 50%;
+    background: #ffffff;
+}
+.booking-wrapper .s-time .g-left, .booking-wrapper .s-time .end{
+	padding: 4px 2px;
+	white-space: nowrap;
+}
+
+.booking-wrapper span.hour {
+    font-size: 14px;  font-weight: 600;
+}
+.booking-wrapper span.minutes {
+    font-size: 9px;
+    font-weight: 600;
+    position: relative;
+    top: -4px;
+    left: 1px;
+    height: 17px;
+    display: inline-block;
+    border-bottom: 2px solid #A37979;
+}
+
+.booking-wrapper .booking td{
+    vertical-align: top;
+	font-size:12px;
+}
+
+.booking-wrapper .booking table thead tr td div
+{
+    color: #000;
+    text-align: center;
+    overflow: hidden;
+    background-color: #ffffff;
+    margin: 1px;
+    /*cursor: pointer;*/
+    padding: 8px 0;
+    font-size: 10px;
+    font-weight: 400;
+    border: solid 1px silver;
+    width: 64px;
+    background: url(images/grad.png) left bottom repeat-x;
+    min-height: 13px;
+}
+.booking-wrapper .booking table thead tr td div:hover
+{
+  /*  color: #555;
+    border-color: #bfbfbf;
+    background: url(images/gradRev.png) left bottom repeat-x;*/
+}
+.booking-wrapper .booking table thead tr td.hovered div
+{
+    /*color: #444;*/
+}
+.booking-wrapper .booking table thead tr td div.selected, 
+.booking-wrapper .booking table thead tr td div.selected:hover
+{
+    background: url(images/ggrad.png) left -2px repeat-x;
+    border-color: #b7c4df;
+    color: #444;
+}
+.booking-wrapper .booking table tbody tr td div {
+    border: solid 1px #ddd;
+    padding: 0px 0px 0px 0px;
+    align-content: center;
+    margin: 1px;
+    text-align: center;
+    min-height: 13px;
+    width: 64px;
+	height: 36px;
+    overflow: hidden;
+	line-height: 1em;
+}
+.booking-wrapper .booking table tbody tr td.hovered div
+{
+    
+    border-color: #ccc;
+    background: url(images/ggrad2.png) left bottom repeat-x;
+}
+.booking-wrapper .booking table tbody tr td div.selected, .booking-wrapper .booking table tbody tr td div.selected:hover
+{
+    background: url(images/ggrad.png) left -2px repeat-x;
+    border-color: #b7c4df;
+}
+
+.booking-wrapper .booking table tbody tr td div:hover
+{
+    background: #2CA300;
+    border-color: #768394;
+    /*background: url(images/ggrad2.png) left bottom repeat-x;*/
+}
+.booking-wrapper .booking table tbody .d6 div,
+.booking-wrapper .booking table tbody .d7 div {
+    background: #FFDADC;
+    border-color: #D8BDBD;
+    /*background: #F8FCA4;*/
+    /*border-color: #B4B696;*/
+}
+
+.booking-wrapper .booking table tbody tr td.can_not_booked div{
+    border: solid 1px #ddd;
+    background: #eee;
+}
+
+.booking-wrapper .booking table tbody tr td.empty div{
+    background: #eeee;
+    border-color: #C0BFBF;
+}
+.booking-wrapper .booking table tbody tr td.not-available div {
+    background: #DFDFDF;
+    border-color: #C0BFBF;
+}
+
+.booking-wrapper .booking table tbody tr td.mine div {
+    background: #B18AC2;
+    border-color: #885AA5;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.booking-wrapper .booking.mm-EDIT table tbody tr td.busy div,
+.booking-wrapper .booking table tbody tr td.free div {
+    cursor: pointer;
+}
+
+.booking-wrapper .booking table tbody tr td.busy div {
+    background: #79B36B;
+    border-color: #79B36B;
+}
+
+.booking-wrapper .booking table tbody tr td.booked div {
+    background: #2CA300;
+    border-color: #768394;
+}
+
+.ui-dialog .f-part{
+    background: #DBF7C5;
+    padding: 10px;
+    box-shadow: 0px 0px 1px #222222;
+}
+.ui-dialog .color-items {
+        display: none;
+        list-style: none;
+        margin: 18px 0;
+        padding: 0;
+    }
+.ui-dialog .color-items li{
+        padding: 0 9px;
+        display: inline;
+        margin: 0 9px;
+        box-shadow: 2px 1px 4px #000000;
+        cursor: pointer;
+    }
+.ui-dialog .color-box{
+        padding: 0 9px;
+        margin: 0 9px;
+        box-shadow: 2px 1px 4px #000000;
+        cursor: pointer;
+    }
+
+
+.booking-wrapper #workarea #tabs {
+    list-style: none;
+    margin: 0 ;
+    padding: 0;
+}
+
+.booking-wrapper .button-wrap{
+    padding: 10px 14px 12px;
+    height: 71px;
+    border-left: 1px solid #dbdbdb;
+    border-top: 1px solid #dbdbdb;
+    border-right: 1px solid #dbdbdb;
+	margin-bottom: 1px;
+}
+
+.booking-wrapper .button-left, .booking-wrapper .button-right{
+    border-radius: 22px;
+    display: block;
+    width: 43px;
+    height: 43px;
+
+}
+
+.booking-wrapper .button-left{
+    background: url('images/icon.jpg') no-repeat -29px -158px #000000;
+}
+
+.booking-wrapper .button-right{
+    background: url('images/icon.jpg') no-repeat -329px -98px #000000;
+}
+
+.booking-wrapper .button-left:hover,
+.booking-wrapper .button-right:hover {
+    background-color: #C0C0C0;
+}
+
+.booking-wrapper .field label.g-left {
+    min-width: 77px;
+    margin: 7px;
+}
+
+.booking-wrapper .text {
+    padding: 4px 6px;
+}
+
+.booking-wrapper .pay-systems{
+    list-style: none;
+    margin: 0;
+    padding: 0
+}
+
+.booking-wrapper .pay-systems li{
+    margin: 8px 10px 8px;
+}
+
+
+/* Стили для кнопки */
+.booking-wrapper .datepicker-wrapper {
+    display: inline-block;
+    position: relative;
+    font-weight: bold;
+}
+
+.booking-wrapper .datepicker-wrapper input {
+    border: none;
+    background: transparent;
+    width: 120px;
+    padding: 6px 10px;
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;
+}
+
+.booking-wrapper .datepicker-wrapper .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #2CA300;
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+
+.booking-wrapper .datepicker-wrapper .button:hover {
+    background-color: #19b100;
+}
+
+.booking-wrapper .datepicker-wrapper input:focus {
+    border-bottom: 2px solid #ccc;
+}
+
+.ui-datepicker {
+    font-size: 13px;
+	width: 250px !important;	
+}
+.ui-datepicker .ui-datepicker-title select{
+	font-size: 0.8em !important;
+	font-weight: 500;
+}
+
+.ui-dialog .label{
+	color:#555;
+	display: inline-block;
+    max-width: 100%;
+    margin-bottom: 5px;
+    font-weight: 700;
+	font-size: 15px;
+    padding: 5px 0px;
+}
+
+.ui-dialog .text {
+    padding: 4px 6px;
+	width:100%;
+}
+
+#booking-make,#booking-pay,#booking-paid {display:none}
+
+@media (max-width: 767px) {
+	.booking-wrapper .description img{
+		width: 100%;
+		height: auto;
+	}
+	.booking-wrapper #tabs li.g-left {
+		width: 33%;
+	}
+	.booking-wrapper #tabs li a {
+    	padding: 8px 4px;
+    }
+	.booking-wrapper {
+		overflow-x: auto; 
+	}
+	.booking::after {
+		content: "← листайте →";
+		display: block;
+		text-align: center;
+		font-size: 12px;
+		color: #999;
+		margin: 5px 0;
+	}
+}
